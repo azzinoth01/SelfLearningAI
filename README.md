@@ -1,11 +1,11 @@
-This is a small project I made in order to understand neural networks. 
-I created an AI that is capable of learning a small race track by only geting the distance value to the walls in all directions as input.
-The AI does not know how the track looks like.
+This is a small project I made in order to understand neural networks.
+I created an AI that is capable of learning a small race track by only getting the distance values to the walls in all directions as input.
+The AI does not know what the track looks like.
 
-The selflearning works by giving the AI an score based on how far it got on the track. The AIs with the highest score get repopulated with mutation into the next generation unitl the learning is stoped. 
-Only AIs who did better than their last best generation are saved.
+The self-learning works by giving the AI a score based on how far it got on the track. The AIs with the highest scores get repopulated with mutations into the next generation until the learning is stopped.
+Only AIs that performed better than their previous best generation are saved.
 
-To define the training settings use change the values of the Scriptable object the Resources folder.
-To start the training go into playmode and go to the "AICreator" gameobject and make an rightclick on the Create Ai Player component and use the option "Start AI spawning" 
+To define the training settings, change the values of the Scriptable Object in the Resources folder.
+To start the training, go into Play Mode, select the "AICreator" GameObject, right-click on the Create AI Player component, and choose the option "Start AI Spawning."
 
-In the "brainCreator" gameobject you can set the base brain which will be used as the starting AI for all created AIs to evelove from.
+In the "brainCreator" GameObject, you can set the base brain that will be used as the starting AI for all created AIs to evolve from.
