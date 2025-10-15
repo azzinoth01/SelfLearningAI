@@ -24,3 +24,5 @@ MonoBehaviour:
   _aIMaxNoMoveFrames: 50
   _aIMaxOnlyRotationFrames: 50
   _aITestCycle: 1
+  _startTime: 5
+  _timeIncreasePerTenGenerations: 10

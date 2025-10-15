@@ -9,7 +9,8 @@ using System.Linq;
 using UnityEditor;
 using UnityEngine;
 
-public class BrainCreator : MonoBehaviour {
+public class BrainCreator : MonoBehaviour
+{
     [SerializeField] private string _brainStoragePath;
     private List<INeuralNetworkBrain> _brainList;
     [SerializeField] private int _currentBrainId;
@@ -48,25 +49,25 @@ public class BrainCreator : MonoBehaviour {
         _brainList = new List<INeuralNetworkBrain>();
     }
 
-    private void CreateBrainFromParentBrain(NeuralNetworkBrain parentBrain, int MutationIncrease = 0, bool mutate = true) {
+    private void CreateBrainFromParentBrain(NeuralNetworkBrain parentBrain,int MutationIncrease = 0,bool mutate = true) {
 
-        NeuralNetworkBrain brain = new NeuralNetworkBrain(parentBrain, 1 + MutationIncrease, mutate);
+        NeuralNetworkBrain brain = new NeuralNetworkBrain(parentBrain,1 + MutationIncrease,mutate);
         _brainList.Add(brain);
     }
 
     public void CreateNewBrainGen() {
-        if (_currentParentBrain == null) {
+        if(_currentParentBrain == null) {
             return;
         }
-        if (_brainList == null || _brainList.Count == 0) {
+        if(_brainList == null || _brainList.Count == 0) {
             _brainList = new List<INeuralNetworkBrain>();
-            for (int i = 0; i < SettingsObject.Instance.AIBrainsToCreate; i++) {
-                CreateBrainFromParentBrain(_currentParentBrain.Brain, 0, false);
+            for(int i = 0; i < SettingsObject.Instance.AIBrainsToCreate; i++) {
+                CreateBrainFromParentBrain(_currentParentBrain.Brain,0,false);
             }
             _bestGeneration = _currentBrainId;
             return;
         }
-        if (_currentTestCycle < SettingsObject.Instance.AITestCycle) {
+        if(_currentTestCycle < SettingsObject.Instance.AITestCycle) {
 
             _currentTestCycle = _currentTestCycle + 1;
         }
@@ -77,12 +78,13 @@ public class BrainCreator : MonoBehaviour {
 
             _brainList = new List<INeuralNetworkBrain>();
 
-            foreach (INeuralNetworkBrain brain in bestBrainsThisBatch) {
-                CreateBrainFromParentBrain((NeuralNetworkBrain)brain, 0, false);
+            foreach(INeuralNetworkBrain brain in bestBrainsThisBatch) {
+                CreateBrainFromParentBrain((NeuralNetworkBrain) brain,0,false);
             }
-            foreach (INeuralNetworkBrain brain in bestBrainsThisBatch) {
-                for (int i = 0; i < 9; i++) {
-                    CreateBrainFromParentBrain((NeuralNetworkBrain)brain, _increaseMutationAmount);
+            foreach(INeuralNetworkBrain brain in bestBrainsThisBatch) {
+
+                for(int i = 0; i < 9; i++) {
+                    CreateBrainFromParentBrain((NeuralNetworkBrain) brain,_increaseMutationAmount);
                 }
             }
         }
@@ -91,12 +93,12 @@ public class BrainCreator : MonoBehaviour {
 
     private void CheckBrainGeneration() {
         NeuralNetworkBrain bestBrainThisGen;
-        if (_brainList.Count == 0) {
-            CreateBrainFromParentBrain(_currentParentBrain.Brain, 0, false);
+        if(_brainList.Count == 0) {
+            CreateBrainFromParentBrain(_currentParentBrain.Brain,0,false);
         }
         bestBrainThisGen = FindBestBrain(_brainList);
         _currentBrainId = _currentBrainId + 1;
-        if (bestBrainThisGen.AverageValue > _currentParentBrain.Brain.AverageValue) {
+        if(bestBrainThisGen.AverageValue > _currentParentBrain.Brain.AverageValue) {
             ReplaceParentBrain(bestBrainThisGen);
             _increaseMutationAmount = 0;
         }
@@ -108,24 +110,24 @@ public class BrainCreator : MonoBehaviour {
     }
 
     private NeuralNetworkBrain FindBestBrain(List<INeuralNetworkBrain> brainList) {
-        if (brainList == null || brainList.Count == 0) {
+        if(brainList == null || brainList.Count == 0) {
             return null;
         }
-        NeuralNetworkBrain bestBrainThisGen = (NeuralNetworkBrain)brainList[0];
-        foreach (NeuralNetworkBrain brain in brainList) {
+        NeuralNetworkBrain bestBrainThisGen = (NeuralNetworkBrain) brainList[0];
+        foreach(NeuralNetworkBrain brain in brainList) {
 
-            if (bestBrainThisGen.AverageValue < brain.AverageValue) {
+            if(bestBrainThisGen.AverageValue < brain.AverageValue) {
                 bestBrainThisGen = brain;
             }
         }
         return bestBrainThisGen;
     }
     private List<NeuralNetworkBrain> GetBestBrainsOfThisBatch() {
-        if (_brainList == null || _brainList.Count == 0) {
+        if(_brainList == null || _brainList.Count == 0) {
             return new List<NeuralNetworkBrain>();
         }
         List<NeuralNetworkBrain> sortedList = new List<NeuralNetworkBrain>();
-        foreach (NeuralNetworkBrain brain in _brainList) {
+        foreach(NeuralNetworkBrain brain in _brainList) {
             sortedList.Add(brain);
         }
         sortedList = sortedList.OrderByDescending(x => x.AverageValue).ToList();
@@ -141,7 +143,7 @@ public class BrainCreator : MonoBehaviour {
         _currentParentBrain.Brain = brain;
         _bestGeneration = _currentBrainId;
         // "Assets/ScriptableObjects/brainGen"
-        AssetDatabase.CreateAsset(_currentParentBrain, _brainStoragePath + CurrentBrainId + ".asset");
+        AssetDatabase.CreateAsset(_currentParentBrain,_brainStoragePath + CurrentBrainId + ".asset");
         AssetDatabase.SaveAssets();
         AssetDatabase.Refresh();
     }

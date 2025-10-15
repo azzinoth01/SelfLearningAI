@@ -1,0 +1,920 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4434c58a07121dc44864626c363232ca, type: 3}
+  m_Name: brainGen111
+  m_EditorClassIdentifier: 
+  _brain:
+    _nodeList:
+    - _id: 0
+      _value: 26.92285
+      _bias: -0.18844211
+      _connectedNodes: []
+      _layer: 0
+    - _id: 1
+      _value: 4.5459666
+      _bias: 0.88435507
+      _connectedNodes: []
+      _layer: 0
+    - _id: 2
+      _value: 11.8252125
+      _bias: -0.26783025
+      _connectedNodes: []
+      _layer: 0
+    - _id: 3
+      _value: 3.5623436
+      _bias: 0.45078942
+      _connectedNodes: []
+      _layer: 0
+    - _id: 4
+      _value: 6.5870347
+      _bias: -0.40435612
+      _connectedNodes: []
+      _layer: 0
+    - _id: 5
+      _value: 31.185974
+      _bias: 0.19653714
+      _connectedNodes: []
+      _layer: 0
+    - _id: 6
+      _value: 6.712239
+      _bias: 0.8649969
+      _connectedNodes: []
+      _layer: 0
+    - _id: 7
+      _value: 8.222769
+      _bias: 0.16053593
+      _connectedNodes: []
+      _layer: 0
+    - _id: 8
+      _value: 70.51443
+      _bias: -0.44238126
+      _connectedNodes: []
+      _layer: 0
+    - _id: 9
+      _value: 18.866936
+      _bias: 0.82531404
+      _connectedNodes: []
+      _layer: 0
+    - _id: 10
+      _value: 0
+      _bias: -1.5015138
+      _connectedNodes:
+      - _nodeId: 0
+        _weight: 0.44104573
+      - _nodeId: 1
+        _weight: 0.71286345
+      - _nodeId: 2
+        _weight: -1.2154894
+      - _nodeId: 3
+        _weight: 0.47469613
+      - _nodeId: 4
+        _weight: 0.0620085
+      - _nodeId: 5
+        _weight: -0.26929644
+      - _nodeId: 6
+        _weight: 0.10244119
+      - _nodeId: 7
+        _weight: 0.5138838
+      - _nodeId: 8
+        _weight: -0.71241236
+      - _nodeId: 9
+        _weight: 0.6999302
+      _layer: 1
+    - _id: 11
+      _value: 73.51685
+      _bias: -1.2249973
+      _connectedNodes:
+      - _nodeId: 0
+        _weight: 1.431036
+      - _nodeId: 1
+        _weight: 0.66296315
+      - _nodeId: 2
+        _weight: 0.9675354
+      - _nodeId: 3
+        _weight: -0.6562662
+      - _nodeId: 4
+        _weight: -0.68333817
+      - _nodeId: 5
+        _weight: 0.73181653
+      - _nodeId: 6
+        _weight: -0.47621572
+      - _nodeId: 7
+        _weight: 0.63200736
+      - _nodeId: 8
+        _weight: 0.15287423
+      - _nodeId: 9
+        _weight: -0.37125576
+      _layer: 1
+    - _id: 12
+      _value: 42.55723
+      _bias: 1.350869
+      _connectedNodes:
+      - _nodeId: 0
+        _weight: -0.17763722
+      - _nodeId: 1
+        _weight: 0.38140914
+      - _nodeId: 2
+        _weight: -1.3561256
+      - _nodeId: 3
+        _weight: 0.81847596
+      - _nodeId: 4
+        _weight: -0.57926655
+      - _nodeId: 5
+        _weight: 0.32084867
+      - _nodeId: 6
+        _weight: -0.9147072
+      - _nodeId: 7
+        _weight: -0.30785596
+      - _nodeId: 8
+        _weight: 0.6983886
+      - _nodeId: 9
+        _weight: 0.5623665
+      _layer: 1
+    - _id: 13
+      _value: 0
+      _bias: 1.5601543
+      _connectedNodes:
+      - _nodeId: 0
+        _weight: -0.959888
+      - _nodeId: 1
+        _weight: 0.7792654
+      - _nodeId: 2
+        _weight: -0.6329591
+      - _nodeId: 3
+        _weight: -0.4103762
+      - _nodeId: 4
+        _weight: -0.087025166
+      - _nodeId: 5
+        _weight: 0.9673281
+      - _nodeId: 6
+        _weight: -0.35728276
+      - _nodeId: 7
+        _weight: -0.62588406
+      - _nodeId: 8
+        _weight: -0.966959
+      - _nodeId: 9
+        _weight: -0.62930465
+      _layer: 1
+    - _id: 14
+      _value: 0
+      _bias: 1.1084905
+      _connectedNodes:
+      - _nodeId: 0
+        _weight: -0.5351708
+      - _nodeId: 1
+        _weight: -0.2648996
+      - _nodeId: 2
+        _weight: 0.6201422
+      - _nodeId: 3
+        _weight: 0.014844537
+      - _nodeId: 4
+        _weight: -0.9420135
+      - _nodeId: 5
+        _weight: -1.0082438
+      - _nodeId: 6
+        _weight: -0.76046014
+      - _nodeId: 7
+        _weight: -0.5727091
+      - _nodeId: 8
+        _weight: 0.4879484
+      - _nodeId: 9
+        _weight: 0.58120465
+      _layer: 1
+    - _id: 15
+      _value: 88.35429
+      _bias: 1.0823814
+      _connectedNodes:
+      - _nodeId: 0
+        _weight: 0.8465413
+      - _nodeId: 1
+        _weight: -0.6698679
+      - _nodeId: 2
+        _weight: -0.19083035
+      - _nodeId: 3
+        _weight: -0.45991647
+      - _nodeId: 4
+        _weight: 0.58602643
+      - _nodeId: 5
+        _weight: -0.14017427
+      - _nodeId: 6
+        _weight: -0.92443514
+      - _nodeId: 7
+        _weight: 0.8225224
+      - _nodeId: 8
+        _weight: 0.95997834
+      - _nodeId: 9
+        _weight: 0.19512308
+      _layer: 1
+    - _id: 16
+      _value: 0
+      _bias: -2.3965178
+      _connectedNodes:
+      - _nodeId: 0
+        _weight: 0.96185255
+      - _nodeId: 1
+        _weight: -0.62695384
+      - _nodeId: 2
+        _weight: -0.5597818
+      - _nodeId: 3
+        _weight: -0.7495148
+      - _nodeId: 4
+        _weight: 0.0931772
+      - _nodeId: 5
+        _weight: 0.7125349
+      - _nodeId: 6
+        _weight: -0.018632561
+      - _nodeId: 7
+        _weight: -0.34184396
+      - _nodeId: 8
+        _weight: -0.9298909
+      - _nodeId: 9
+        _weight: -0.83914685
+      _layer: 1
+    - _id: 17
+      _value: 15.2751465
+      _bias: -1.4380993
+      _connectedNodes:
+      - _nodeId: 0
+        _weight: 0.974133
+      - _nodeId: 1
+        _weight: 0.32973906
+      - _nodeId: 2
+        _weight: 0.63046384
+      - _nodeId: 3
+        _weight: 0.77070355
+      - _nodeId: 4
+        _weight: 1.3945105
+      - _nodeId: 5
+        _weight: -0.9541578
+      - _nodeId: 6
+        _weight: 0.06542933
+      - _nodeId: 7
+        _weight: -0.0514282
+      - _nodeId: 8
+        _weight: 0.071243405
+      - _nodeId: 9
+        _weight: -0.30118203
+      _layer: 1
+    - _id: 18
+      _value: 0.37061918
+      _bias: 1.1028197
+      _connectedNodes:
+      - _nodeId: 0
+        _weight: 0.9040253
+      - _nodeId: 1
+        _weight: 0.343917
+      - _nodeId: 2
+        _weight: -0.14353171
+      - _nodeId: 3
+        _weight: -0.9111748
+      - _nodeId: 4
+        _weight: -0.67593384
+      - _nodeId: 5
+        _weight: 0.35304543
+      - _nodeId: 6
+        _weight: -0.40001
+      - _nodeId: 7
+        _weight: -0.4323304
+      - _nodeId: 8
+        _weight: -0.5408859
+      - _nodeId: 9
+        _weight: 0.8549957
+      _layer: 1
+    - _id: 19
+      _value: 47.948364
+      _bias: 0.78321975
+      _connectedNodes:
+      - _nodeId: 0
+        _weight: 0.061808586
+      - _nodeId: 1
+        _weight: -0.06520665
+      - _nodeId: 2
+        _weight: 0.78480744
+      - _nodeId: 3
+        _weight: 0.22647989
+      - _nodeId: 4
+        _weight: 0.12542832
+      - _nodeId: 5
+        _weight: -1.3706492
+      - _nodeId: 6
+        _weight: 0.99298954
+      - _nodeId: 7
+        _weight: 0.45256636
+      - _nodeId: 8
+        _weight: 0.6865486
+      - _nodeId: 9
+        _weight: 0.99809086
+      _layer: 1
+    - _id: 20
+      _value: 0
+      _bias: 0.29327846
+      _connectedNodes:
+      - _nodeId: 10
+        _weight: -0.8621783
+      - _nodeId: 11
+        _weight: -1.4990499
+      - _nodeId: 12
+        _weight: -0.4567424
+      - _nodeId: 13
+        _weight: 0.89986205
+      - _nodeId: 14
+        _weight: -0.48023677
+      - _nodeId: 15
+        _weight: -0.12676466
+      - _nodeId: 16
+        _weight: -0.90750635
+      - _nodeId: 17
+        _weight: -0.9859402
+      - _nodeId: 18
+        _weight: 0.17974102
+      - _nodeId: 19
+        _weight: -0.24238312
+      _layer: 2
+    - _id: 21
+      _value: 64.41685
+      _bias: 0.1675719
+      _connectedNodes:
+      - _nodeId: 10
+        _weight: -0.008827567
+      - _nodeId: 11
+        _weight: 0.6987226
+      - _nodeId: 12
+        _weight: -0.2693988
+      - _nodeId: 13
+        _weight: -0.41471222
+      - _nodeId: 14
+        _weight: 0.78970593
+      - _nodeId: 15
+        _weight: 0.25627422
+      - _nodeId: 16
+        _weight: -0.025942445
+      - _nodeId: 17
+        _weight: -0.19838834
+      - _nodeId: 18
+        _weight: 1.1149209
+      - _nodeId: 19
+        _weight: 0.09010804
+      _layer: 2
+    - _id: 22
+      _value: 0
+      _bias: 0.7576885
+      _connectedNodes:
+      - _nodeId: 10
+        _weight: -0.47287643
+      - _nodeId: 11
+        _weight: -0.4285103
+      - _nodeId: 12
+        _weight: 0.9704883
+      - _nodeId: 13
+        _weight: -0.48151886
+      - _nodeId: 14
+        _weight: -0.9383316
+      - _nodeId: 15
+        _weight: -0.09999716
+      - _nodeId: 16
+        _weight: 0.14592063
+      - _nodeId: 17
+        _weight: 0.092041135
+      - _nodeId: 18
+        _weight: 1.1312704
+      - _nodeId: 19
+        _weight: -0.08561921
+      _layer: 2
+    - _id: 23
+      _value: 0
+      _bias: -1.1447647
+      _connectedNodes:
+      - _nodeId: 10
+        _weight: 0.29519412
+      - _nodeId: 11
+        _weight: -0.19362557
+      - _nodeId: 12
+        _weight: -0.6634338
+      - _nodeId: 13
+        _weight: -0.39151752
+      - _nodeId: 14
+        _weight: -0.3549322
+      - _nodeId: 15
+        _weight: 0.48820326
+      - _nodeId: 16
+        _weight: 0.2736425
+      - _nodeId: 17
+        _weight: -0.26082432
+      - _nodeId: 18
+        _weight: -0.7391112
+      - _nodeId: 19
+        _weight: 0.029732823
+      _layer: 2
+    - _id: 24
+      _value: 13.989763
+      _bias: -0.004023671
+      _connectedNodes:
+      - _nodeId: 10
+        _weight: 0.83221555
+      - _nodeId: 11
+        _weight: -0.073230624
+      - _nodeId: 12
+        _weight: 1.7224569
+      - _nodeId: 13
+        _weight: 0.5604634
+      - _nodeId: 14
+        _weight: 0.5875429
+      - _nodeId: 15
+        _weight: -0.8565874
+      - _nodeId: 16
+        _weight: -0.8152244
+      - _nodeId: 17
+        _weight: 0.9921906
+      - _nodeId: 18
+        _weight: -0.41845167
+      - _nodeId: 19
+        _weight: 0.1409198
+      _layer: 2
+    - _id: 25
+      _value: 25.847343
+      _bias: 0.9396729
+      _connectedNodes:
+      - _nodeId: 10
+        _weight: 1.3554914
+      - _nodeId: 11
+        _weight: 0.036138892
+      - _nodeId: 12
+        _weight: -0.9355874
+      - _nodeId: 13
+        _weight: -0.67486405
+      - _nodeId: 14
+        _weight: 0.6000099
+      - _nodeId: 15
+        _weight: 0.37093875
+      - _nodeId: 16
+        _weight: 0.022674918
+      - _nodeId: 17
+        _weight: 0.38247654
+      - _nodeId: 18
+        _weight: 0.79261875
+      - _nodeId: 19
+        _weight: 0.48295054
+      _layer: 2
+    - _id: 26
+      _value: 13.216457
+      _bias: 0.37137067
+      _connectedNodes:
+      - _nodeId: 10
+        _weight: -0.48944366
+      - _nodeId: 11
+        _weight: 0.13541949
+      - _nodeId: 12
+        _weight: -0.88032484
+      - _nodeId: 13
+        _weight: -0.7642598
+      - _nodeId: 14
+        _weight: -0.37025058
+      - _nodeId: 15
+        _weight: 0.45740482
+      - _nodeId: 16
+        _weight: -0.40217307
+      - _nodeId: 17
+        _weight: -0.82868433
+      - _nodeId: 18
+        _weight: -0.2904173
+      - _nodeId: 19
+        _weight: 0.26499116
+      _layer: 2
+    - _id: 27
+      _value: 68.73589
+      _bias: -0.04177594
+      _connectedNodes:
+      - _nodeId: 10
+        _weight: -0.3004204
+      - _nodeId: 11
+        _weight: -0.4192754
+      - _nodeId: 12
+        _weight: -0.07744181
+      - _nodeId: 13
+        _weight: -0.5246165
+      - _nodeId: 14
+        _weight: 0.35082623
+      - _nodeId: 15
+        _weight: 1.0555168
+      - _nodeId: 16
+        _weight: -0.593961
+      - _nodeId: 17
+        _weight: 0.38384363
+      - _nodeId: 18
+        _weight: 0.16570318
+      - _nodeId: 19
+        _weight: 0.07743907
+      _layer: 2
+    - _id: 28
+      _value: 0
+      _bias: 1.2608889
+      _connectedNodes:
+      - _nodeId: 10
+        _weight: -0.3978213
+      - _nodeId: 11
+        _weight: 0.405336
+      - _nodeId: 12
+        _weight: -0.39051902
+      - _nodeId: 13
+        _weight: -0.070582986
+      - _nodeId: 14
+        _weight: 0.40135285
+      - _nodeId: 15
+        _weight: -0.3840214
+      - _nodeId: 16
+        _weight: -0.74644494
+      - _nodeId: 17
+        _weight: 0.1894933
+      - _nodeId: 18
+        _weight: 0.3775184
+      - _nodeId: 19
+        _weight: -0.5134361
+      _layer: 2
+    - _id: 29
+      _value: 0
+      _bias: 0.9974668
+      _connectedNodes:
+      - _nodeId: 10
+        _weight: 0.4409487
+      - _nodeId: 11
+        _weight: -0.24967396
+      - _nodeId: 12
+        _weight: 0.17068899
+      - _nodeId: 13
+        _weight: -0.05765021
+      - _nodeId: 14
+        _weight: -0.23486388
+      - _nodeId: 15
+        _weight: -0.47102964
+      - _nodeId: 16
+        _weight: -0.9201927
+      - _nodeId: 17
+        _weight: -0.482329
+      - _nodeId: 18
+        _weight: -0.31545496
+      - _nodeId: 19
+        _weight: 0.2891558
+      _layer: 2
+    - _id: 30
+      _value: 103.08775
+      _bias: 0.8721701
+      _connectedNodes:
+      - _nodeId: 20
+        _weight: 0.7234163
+      - _nodeId: 21
+        _weight: 0.30916286
+      - _nodeId: 22
+        _weight: 0.7112708
+      - _nodeId: 23
+        _weight: -0.047893167
+      - _nodeId: 24
+        _weight: 0.77468455
+      - _nodeId: 25
+        _weight: 0.31114218
+      - _nodeId: 26
+        _weight: 0.07053375
+      - _nodeId: 27
+        _weight: 0.90910625
+      - _nodeId: 28
+        _weight: -0.5381434
+      - _nodeId: 29
+        _weight: -0.57919264
+      _layer: 3
+    - _id: 31
+      _value: 39.78298
+      _bias: 2.2165668
+      _connectedNodes:
+      - _nodeId: 20
+        _weight: 1.39851
+      - _nodeId: 21
+        _weight: -0.09264505
+      - _nodeId: 22
+        _weight: 0.813009
+      - _nodeId: 23
+        _weight: 0.6081476
+      - _nodeId: 24
+        _weight: -0.8190584
+      - _nodeId: 25
+        _weight: 0.50761104
+      - _nodeId: 26
+        _weight: -0.29890752
+      - _nodeId: 27
+        _weight: 0.666651
+      - _nodeId: 28
+        _weight: 0.4830005
+      - _nodeId: 29
+        _weight: 0.47724363
+      _layer: 3
+    - _id: 32
+      _value: 99.88785
+      _bias: -0.24822724
+      _connectedNodes:
+      - _nodeId: 20
+        _weight: -1.2510878
+      - _nodeId: 21
+        _weight: 0.81572676
+      - _nodeId: 22
+        _weight: -0.5800078
+      - _nodeId: 23
+        _weight: -0.3500296
+      - _nodeId: 24
+        _weight: -0.23624384
+      - _nodeId: 25
+        _weight: 0.79736006
+      - _nodeId: 26
+        _weight: 0.7295308
+      - _nodeId: 27
+        _weight: 0.30032453
+      - _nodeId: 28
+        _weight: -0.85276616
+      - _nodeId: 29
+        _weight: 0.06122458
+      _layer: 3
+    - _id: 33
+      _value: 65.5766
+      _bias: 0.15235281
+      _connectedNodes:
+      - _nodeId: 20
+        _weight: -0.09740293
+      - _nodeId: 21
+        _weight: 0.19410893
+      - _nodeId: 22
+        _weight: -0.06364477
+      - _nodeId: 23
+        _weight: 0.1581477
+      - _nodeId: 24
+        _weight: 0.904461
+      - _nodeId: 25
+        _weight: 0.30716798
+      - _nodeId: 26
+        _weight: -0.9626434
+      - _nodeId: 27
+        _weight: 0.6554134
+      - _nodeId: 28
+        _weight: -0.77424026
+      - _nodeId: 29
+        _weight: 0.4037926
+      _layer: 3
+    - _id: 34
+      _value: 1.6053817
+      _bias: -0.13361323
+      _connectedNodes:
+      - _nodeId: 20
+        _weight: -0.17881584
+      - _nodeId: 21
+        _weight: 0.7800368
+      - _nodeId: 22
+        _weight: -0.9161897
+      - _nodeId: 23
+        _weight: 0.12620795
+      - _nodeId: 24
+        _weight: -0.22408164
+      - _nodeId: 25
+        _weight: -0.60250664
+      - _nodeId: 26
+        _weight: -0.054826856
+      - _nodeId: 27
+        _weight: -0.42300832
+      - _nodeId: 28
+        _weight: 0.5159819
+      - _nodeId: 29
+        _weight: -0.6853764
+      _layer: 3
+    - _id: 35
+      _value: 31.917286
+      _bias: 1.494533
+      _connectedNodes:
+      - _nodeId: 20
+        _weight: -0.15566587
+      - _nodeId: 21
+        _weight: 0.28769204
+      - _nodeId: 22
+        _weight: -0.8122275
+      - _nodeId: 23
+        _weight: 1.0274804
+      - _nodeId: 24
+        _weight: -0.9566889
+      - _nodeId: 25
+        _weight: 0.593308
+      - _nodeId: 26
+        _weight: -0.64224875
+      - _nodeId: 27
+        _weight: 0.26808712
+      - _nodeId: 28
+        _weight: -0.02871263
+      - _nodeId: 29
+        _weight: -0.54730535
+      _layer: 3
+    - _id: 36
+      _value: 97.66141
+      _bias: -0.1753949
+      _connectedNodes:
+      - _nodeId: 20
+        _weight: 0.0055116117
+      - _nodeId: 21
+        _weight: 0.84259725
+      - _nodeId: 22
+        _weight: -0.58980036
+      - _nodeId: 23
+        _weight: 0.6165936
+      - _nodeId: 24
+        _weight: -0.6268809
+      - _nodeId: 25
+        _weight: 1.0284841
+      - _nodeId: 26
+        _weight: 0.43784735
+      - _nodeId: 27
+        _weight: 0.29037067
+      - _nodeId: 28
+        _weight: 0.11505234
+      - _nodeId: 29
+        _weight: -0.92589426
+      _layer: 3
+    - _id: 37
+      _value: 36.61218
+      _bias: 0.82440007
+      _connectedNodes:
+      - _nodeId: 20
+        _weight: -0.4491421
+      - _nodeId: 21
+        _weight: -0.5429065
+      - _nodeId: 22
+        _weight: -0.8409059
+      - _nodeId: 23
+        _weight: -0.15912211
+      - _nodeId: 24
+        _weight: 0.73028016
+      - _nodeId: 25
+        _weight: 0.75505424
+      - _nodeId: 26
+        _weight: 0.4498045
+      - _nodeId: 27
+        _weight: 0.5103984
+      - _nodeId: 28
+        _weight: -0.65890634
+      - _nodeId: 29
+        _weight: 0.7987864
+      _layer: 3
+    - _id: 38
+      _value: 0
+      _bias: -0.50478554
+      _connectedNodes:
+      - _nodeId: 20
+        _weight: -0.054965615
+      - _nodeId: 21
+        _weight: -0.5962057
+      - _nodeId: 22
+        _weight: 0.7774086
+      - _nodeId: 23
+        _weight: -0.67885613
+      - _nodeId: 24
+        _weight: -1.493276
+      - _nodeId: 25
+        _weight: -0.37875867
+      - _nodeId: 26
+        _weight: 0.9233954
+      - _nodeId: 27
+        _weight: 0.5331714
+      - _nodeId: 28
+        _weight: -1.0586072
+      - _nodeId: 29
+        _weight: 0.31393576
+      _layer: 3
+    - _id: 39
+      _value: 0
+      _bias: -1.8796371
+      _connectedNodes:
+      - _nodeId: 20
+        _weight: 0.75111413
+      - _nodeId: 21
+        _weight: -0.32104862
+      - _nodeId: 22
+        _weight: 0.07614541
+      - _nodeId: 23
+        _weight: 1.4491374
+      - _nodeId: 24
+        _weight: -0.15110123
+      - _nodeId: 25
+        _weight: 0.4191515
+      - _nodeId: 26
+        _weight: 0.7524028
+      - _nodeId: 27
+        _weight: -0.79039454
+      - _nodeId: 28
+        _weight: 0.94484544
+      - _nodeId: 29
+        _weight: 1.3029349
+      _layer: 3
+    - _id: 40
+      _value: 67.741776
+      _bias: -0.10256338
+      _connectedNodes:
+      - _nodeId: 30
+        _weight: -0.5043974
+      - _nodeId: 31
+        _weight: -0.32503116
+      - _nodeId: 32
+        _weight: 0.50872624
+      - _nodeId: 33
+        _weight: -0.14933956
+      - _nodeId: 34
+        _weight: 0.1773158
+      - _nodeId: 35
+        _weight: -0.89362884
+      - _nodeId: 36
+        _weight: 0.9042468
+      - _nodeId: 37
+        _weight: 0.8652142
+      - _nodeId: 38
+        _weight: -0.5782199
+      - _nodeId: 39
+        _weight: -0.85835433
+      _layer: 4
+    - _id: 41
+      _value: 0
+      _bias: 1.21119
+      _connectedNodes:
+      - _nodeId: 30
+        _weight: -0.5122602
+      - _nodeId: 31
+        _weight: -0.41050494
+      - _nodeId: 32
+        _weight: -0.8985455
+      - _nodeId: 33
+        _weight: 0.5114434
+      - _nodeId: 34
+        _weight: -0.30157244
+      - _nodeId: 35
+        _weight: -0.15365207
+      - _nodeId: 36
+        _weight: -0.5403719
+      - _nodeId: 37
+        _weight: 0.63285446
+      - _nodeId: 38
+        _weight: -0.61251664
+      - _nodeId: 39
+        _weight: -0.8896501
+      _layer: 4
+    - _id: 42
+      _value: 0
+      _bias: -3.410457
+      _connectedNodes:
+      - _nodeId: 30
+        _weight: 0.03651774
+      - _nodeId: 31
+        _weight: 0.54436564
+      - _nodeId: 32
+        _weight: 0.09243953
+      - _nodeId: 33
+        _weight: -1.1584231
+      - _nodeId: 34
+        _weight: 0.6056919
+      - _nodeId: 35
+        _weight: 0.99001527
+      - _nodeId: 36
+        _weight: 0.07093942
+      - _nodeId: 37
+        _weight: -0.060632348
+      - _nodeId: 38
+        _weight: 0.35315463
+      - _nodeId: 39
+        _weight: 1.0513515
+      _layer: 4
+    - _id: 43
+      _value: 20.862823
+      _bias: -0.6365105
+      _connectedNodes:
+      - _nodeId: 30
+        _weight: 1.3918414
+      - _nodeId: 31
+        _weight: -0.45177686
+      - _nodeId: 32
+        _weight: -0.4019953
+      - _nodeId: 33
+        _weight: -0.3586985
+      - _nodeId: 34
+        _weight: -0.31468785
+      - _nodeId: 35
+        _weight: 0.60743856
+      - _nodeId: 36
+        _weight: -0.44409025
+      - _nodeId: 37
+        _weight: -0.43277657
+      - _nodeId: 38
+        _weight: -0.01619637
+      - _nodeId: 39
+        _weight: -0.03385961
+      _layer: 4
+    _maxLayer: 4
+    _powerValueList:
+    - 16287.735
+    _averageValue: 16287.735

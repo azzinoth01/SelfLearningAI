@@ -7,8 +7,9 @@
 using UnityEditor;
 using UnityEngine;
 
-[CreateAssetMenu(fileName = "SettingsObject", menuName = "ScriptableObjects/SettingsObject", order = 2)]
-public class SettingsObject : ScriptableObject {
+[CreateAssetMenu(fileName = "SettingsObject",menuName = "ScriptableObjects/SettingsObject",order = 2)]
+public class SettingsObject : ScriptableObject
+{
 
 
     private static SettingsObject _instance;
@@ -23,10 +24,12 @@ public class SettingsObject : ScriptableObject {
     [SerializeField] private int _aIMaxNoMoveFrames;
     [SerializeField] private int _aIMaxOnlyRotationFrames;
     [SerializeField] private int _aITestCycle;
+    [SerializeField] private float _startTime;
+    [SerializeField] private float _timeIncreasePerTenGenerations;
 
     public static SettingsObject Instance {
         get {
-            if (_instance == null) {
+            if(_instance == null) {
                 _instance = Resources.Load<SettingsObject>("SettingsObject");
             }
             return _instance;
@@ -95,6 +98,18 @@ public class SettingsObject : ScriptableObject {
     public int AITestCycle {
         get {
             return _aITestCycle;
+        }
+    }
+
+    public float StartTime {
+        get {
+            return _startTime;
+        }
+    }
+
+    public float TimeIncreasePerTenGenerations {
+        get {
+            return _timeIncreasePerTenGenerations;
         }
     }
 

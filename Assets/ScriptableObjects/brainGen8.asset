@@ -15,57 +15,57 @@ MonoBehaviour:
   _brain:
     _nodeList:
     - _id: 0
-      _value: 2.5960197
+      _value: 1.9166069
       _bias: -0.18844211
       _connectedNodes: []
       _layer: 0
     - _id: 1
-      _value: 45.716316
+      _value: 57.5551
       _bias: 0.88435507
       _connectedNodes: []
       _layer: 0
     - _id: 2
-      _value: 1.1694124
+      _value: 1.0705402
       _bias: -0.26783025
       _connectedNodes: []
       _layer: 0
     - _id: 3
-      _value: 13.773985
+      _value: 15.938206
       _bias: 0.45078942
       _connectedNodes: []
       _layer: 0
     - _id: 4
-      _value: 1.6752083
+      _value: 1.9398577
       _bias: -0.40435612
       _connectedNodes: []
       _layer: 0
     - _id: 5
-      _value: 15.803722
+      _value: 14.9991865
       _bias: 0.19653714
       _connectedNodes: []
       _layer: 0
     - _id: 6
-      _value: 10.980699
+      _value: 10.929568
       _bias: 0.8649969
       _connectedNodes: []
       _layer: 0
     - _id: 7
-      _value: 40.82101
+      _value: 29.729628
       _bias: 0.16053593
       _connectedNodes: []
       _layer: 0
     - _id: 8
-      _value: 5.1090813
+      _value: 4.029556
       _bias: -0.44238126
       _connectedNodes: []
       _layer: 0
     - _id: 9
-      _value: 0.0829587
+      _value: -0.19634157
       _bias: 0.82531404
       _connectedNodes: []
       _layer: 0
     - _id: 10
-      _value: 64.94831
+      _value: 68.73951
       _bias: 0.20879924
       _connectedNodes:
       - _nodeId: 0
@@ -90,8 +90,8 @@ MonoBehaviour:
         _weight: 0.6999302
       _layer: 1
     - _id: 11
-      _value: 56.83914
-      _bias: -1.360793
+      _value: 55.38145
+      _bias: -0.38613927
       _connectedNodes:
       - _nodeId: 0
         _weight: 0.54100966
@@ -115,7 +115,7 @@ MonoBehaviour:
         _weight: -0.37125576
       _layer: 1
     - _id: 12
-      _value: 0
+      _value: 2.2605486
       _bias: 0.7317853
       _connectedNodes:
       - _nodeId: 0
@@ -140,7 +140,7 @@ MonoBehaviour:
         _weight: 0.5623665
       _layer: 1
     - _id: 13
-      _value: 11.5259075
+      _value: 28.648825
       _bias: 0.77638674
       _connectedNodes:
       - _nodeId: 0
@@ -190,7 +190,7 @@ MonoBehaviour:
         _weight: 0.58120465
       _layer: 1
     - _id: 15
-      _value: 33.73766
+      _value: 23.51891
       _bias: 0.10499489
       _connectedNodes:
       - _nodeId: 0
@@ -240,7 +240,7 @@ MonoBehaviour:
         _weight: -0.83914685
       _layer: 1
     - _id: 17
-      _value: 12.945363
+      _value: 19.689241
       _bias: 0.17755878
       _connectedNodes:
       - _nodeId: 0
@@ -265,7 +265,7 @@ MonoBehaviour:
         _weight: -0.9814367
       _layer: 1
     - _id: 18
-      _value: 0.55254006
+      _value: 39.1539
       _bias: 0.2711036
       _connectedNodes:
       - _nodeId: 0
@@ -273,7 +273,7 @@ MonoBehaviour:
       - _nodeId: 1
         _weight: 0.79669476
       - _nodeId: 2
-        _weight: 0.33476803
+        _weight: -0.36132935
       - _nodeId: 3
         _weight: -0.9111748
       - _nodeId: 4
@@ -283,14 +283,14 @@ MonoBehaviour:
       - _nodeId: 6
         _weight: -0.40001
       - _nodeId: 7
-        _weight: -0.5803523
+        _weight: 0.30073568
       - _nodeId: 8
         _weight: -0.5408859
       - _nodeId: 9
         _weight: 0.8549957
       _layer: 1
     - _id: 19
-      _value: 16.628492
+      _value: 11.62745
       _bias: 0.40972444
       _connectedNodes:
       - _nodeId: 0
@@ -340,7 +340,7 @@ MonoBehaviour:
         _weight: -0.24238312
       _layer: 2
     - _id: 21
-      _value: 20.150145
+      _value: 32.91267
       _bias: 0.34258053
       _connectedNodes:
       - _nodeId: 10
@@ -390,7 +390,7 @@ MonoBehaviour:
         _weight: 0.85682344
       _layer: 2
     - _id: 23
-      _value: 16.223642
+      _value: 0
       _bias: -0.6110065
       _connectedNodes:
       - _nodeId: 10
@@ -415,7 +415,7 @@ MonoBehaviour:
         _weight: 0.029732823
       _layer: 2
     - _id: 24
-      _value: 42.622932
+      _value: 56.328556
       _bias: 0.21736419
       _connectedNodes:
       - _nodeId: 10
@@ -440,7 +440,7 @@ MonoBehaviour:
         _weight: 0.1409198
       _layer: 2
     - _id: 25
-      _value: 55.307697
+      _value: 72.43147
       _bias: 0.49478456
       _connectedNodes:
       - _nodeId: 10
@@ -516,7 +516,7 @@ MonoBehaviour:
       _layer: 2
     - _id: 28
       _value: 0
-      _bias: 0.37689292
+      _bias: 0.9110832
       _connectedNodes:
       - _nodeId: 10
         _weight: -0.5656171
@@ -565,7 +565,7 @@ MonoBehaviour:
         _weight: 0.3777716
       _layer: 2
     - _id: 30
-      _value: 64.6604
+      _value: 90.49126
       _bias: -0.039440274
       _connectedNodes:
       - _nodeId: 20
@@ -590,7 +590,7 @@ MonoBehaviour:
         _weight: -0.57919264
       _layer: 3
     - _id: 31
-      _value: 0.91306996
+      _value: 0
       _bias: -0.2506138
       _connectedNodes:
       - _nodeId: 20
@@ -615,7 +615,7 @@ MonoBehaviour:
         _weight: 0.47724363
       _layer: 3
     - _id: 32
-      _value: 47.932045
+      _value: 96.73413
       _bias: 0.52745485
       _connectedNodes:
       - _nodeId: 20
@@ -629,7 +629,7 @@ MonoBehaviour:
       - _nodeId: 24
         _weight: -0.23624384
       - _nodeId: 25
-        _weight: 0.6949321
+        _weight: 1.1413022
       - _nodeId: 26
         _weight: 0.7295308
       - _nodeId: 27
@@ -640,7 +640,7 @@ MonoBehaviour:
         _weight: 0.06122458
       _layer: 3
     - _id: 33
-      _value: 34.131004
+      _value: 37.14824
       _bias: -0.82483387
       _connectedNodes:
       - _nodeId: 20
@@ -690,8 +690,8 @@ MonoBehaviour:
         _weight: -0.6853764
       _layer: 3
     - _id: 35
-      _value: 3.902062
-      _bias: -0.41252577
+      _value: 0
+      _bias: 0.19831002
       _connectedNodes:
       - _nodeId: 20
         _weight: -0.9859998
@@ -715,7 +715,7 @@ MonoBehaviour:
         _weight: -0.54730535
       _layer: 3
     - _id: 36
-      _value: 17.67769
+      _value: 15.316737
       _bias: -0.2862147
       _connectedNodes:
       - _nodeId: 20
@@ -740,7 +740,7 @@ MonoBehaviour:
         _weight: -0.92589426
       _layer: 3
     - _id: 37
-      _value: 59.543232
+      _value: 78.13425
       _bias: 0.17742646
       _connectedNodes:
       - _nodeId: 20
@@ -815,7 +815,7 @@ MonoBehaviour:
         _weight: 0.49120042
       _layer: 3
     - _id: 40
-      _value: 11.9672365
+      _value: 96.41771
       _bias: -0.8523414
       _connectedNodes:
       - _nodeId: 30
@@ -823,7 +823,7 @@ MonoBehaviour:
       - _nodeId: 31
         _weight: -0.32503116
       - _nodeId: 32
-        _weight: 0.91250396
+        _weight: 1.3853102
       - _nodeId: 33
         _weight: -0.14933956
       - _nodeId: 34
@@ -908,7 +908,7 @@ MonoBehaviour:
       - _nodeId: 36
         _weight: -0.44409025
       - _nodeId: 37
-        _weight: -0.044096142
+        _weight: -0.43277657
       - _nodeId: 38
         _weight: -0.01619637
       - _nodeId: 39
@@ -916,7 +916,5 @@ MonoBehaviour:
       _layer: 4
     _maxLayer: 4
     _powerValueList:
-    - 6.9725266
-    - 6.993347
-    - 6.962265
-    _averageValue: 6.976046
+    - 6.760498
+    _averageValue: 6.760498

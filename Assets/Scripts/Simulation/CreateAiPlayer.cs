@@ -4,9 +4,11 @@
 //  Time：2023-11-07 20:27:39
 //  GitUser: azzinoth01
 //===================================================
+using Sirenix.OdinInspector;
 using UnityEngine;
 
-public class CreateAiPlayer : MonoBehaviour {
+public class CreateAiPlayer : MonoBehaviour
+{
     [SerializeField] private GameObject _playerPrefab;
     [SerializeField] private Transform _startPosition;
     [SerializeField] private BrainCreator _brainCreator;
@@ -32,8 +34,8 @@ public class CreateAiPlayer : MonoBehaviour {
     private void SpawnCharacter() {
         int spawnAmount = SettingsObject.Instance.AISpawnAmount;
 
-        for (int i = 0; i < spawnAmount; i++) {
-            GameObject obj = Instantiate(_playerPrefab, _startPosition.position, Quaternion.identity, _spawnContainer);
+        for(int i = 0; i < spawnAmount; i++) {
+            GameObject obj = Instantiate(_playerPrefab,_startPosition.position,Quaternion.identity,_spawnContainer);
             obj.SetActive(false);
         }
     }
@@ -41,18 +43,18 @@ public class CreateAiPlayer : MonoBehaviour {
     private bool SpawnAIPlayer(int spawnIndex) {
         ICharacter character = CharacterContainer.Instance.ControlAbleCharacterQueue.Pop();
 
-        if (character.CanTakeControl() == false) {
+        if(character.CanTakeControl() == false) {
             return false;
         }
-        ResetCharacter(character, spawnIndex);
+        ResetCharacter(character,spawnIndex);
 
         return true;
     }
-    private bool ResetCharacter(ICharacter character, int spawnIndex) {
+    private bool ResetCharacter(ICharacter character,int spawnIndex) {
         GameObject obj = character.GetGameObject();
 
         NeuralNetwork neuralNetwork = obj.GetComponent<NeuralNetwork>();
-        if (character.TakeControl(neuralNetwork) == false) {
+        if(character.TakeControl(neuralNetwork) == false) {
             return false;
         }
         neuralNetwork.Brain = _brainCreator.BrainList[spawnIndex];
@@ -70,29 +72,33 @@ public class CreateAiPlayer : MonoBehaviour {
         CharacterScore score = obj.GetComponent<CharacterScore>();
         score.CheckpointList = _checkpointList;
 
-
+        AliveTimer aliveTimer = obj.GetComponent<AliveTimer>();
+        int tenGenerationsCount = _brainCreator.CurrentBrainId / 10;
+        float time = SettingsObject.Instance.StartTime + (SettingsObject.Instance.TimeIncreasePerTenGenerations * tenGenerationsCount);
+        aliveTimer.RemainingTime = time;
+        aliveTimer.enabled = true;
 
         obj.SetActive(true);
         return true;
     }
 
     private void Update() {
-        if (_brainCreator.BrainList == null) {
+        if(_brainCreator.BrainList == null) {
             _brainCreator.CreateNewBrainGen();
             _spawnCount = 0;
         }
 
-        if (_spawnCount >= _brainCreator.BrainList.Count && SettingsObject.Instance.AISpawnAmount == CharacterContainer.Instance.ControlAbleCharacterQueue.Count) {
+        if(_spawnCount >= _brainCreator.BrainList.Count && SettingsObject.Instance.AISpawnAmount == CharacterContainer.Instance.ControlAbleCharacterQueue.Count) {
             _brainCreator.CreateNewBrainGen();
             _spawnCount = 0;
         }
-        else if (_spawnCount >= _brainCreator.BrainList.Count) {
+        else if(_spawnCount >= _brainCreator.BrainList.Count) {
             return;
         }
 
-        if (_startSpawning == true && CharacterContainer.Instance.ControlAbleCharacterQueue.Count != 0) {
+        if(_startSpawning == true && CharacterContainer.Instance.ControlAbleCharacterQueue.Count != 0) {
 
-            if (SpawnAIPlayer(_spawnCount) == true) {
+            if(SpawnAIPlayer(_spawnCount) == true) {
                 _spawnCount = _spawnCount + 1;
             }
         }
@@ -100,10 +106,12 @@ public class CreateAiPlayer : MonoBehaviour {
     }
 
     [ContextMenu("Start AI spawning")]
+    [Button("Start AI spawning")]
     private void StartAI() {
         _startSpawning = true;
     }
 
+    [Button("Stop AI spawning")]
     [ContextMenu("Stop AI spawning")]
     public void StopAI() {
         _startSpawning = false;

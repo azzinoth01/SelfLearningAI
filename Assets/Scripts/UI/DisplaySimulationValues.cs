@@ -6,7 +6,8 @@
 //===================================================
 using UnityEngine;
 
-public class DisplaySimulationValues : MonoBehaviour {
+public class DisplaySimulationValues : MonoBehaviour
+{
     [SerializeField] private CreateAiPlayer _createAIPlayer;
     [SerializeField] private BrainCreator _brainCreator;
     [SerializeField] private TMPro.TMP_Text _spawnCount;
