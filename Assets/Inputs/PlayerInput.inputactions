@@ -1,5 +1,6 @@
 {
-    "name": "NewInputSystem",
+    "version": 1,
+    "name": "PlayerInput",
     "maps": [
         {
             "name": "MovePlayer",

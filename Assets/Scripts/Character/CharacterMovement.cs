@@ -31,7 +31,7 @@ public class CharacterMovement : MonoBehaviour, ICharacter {
         }
         Vector3 rotatedMove = new Vector3(_controlObject.MoveDirection * _moveSpeed, 0, 0);
         rotatedMove = transform.rotation * rotatedMove;
-        _body.velocity = rotatedMove;
+        _body.linearVelocity = rotatedMove;
 
     }
 
