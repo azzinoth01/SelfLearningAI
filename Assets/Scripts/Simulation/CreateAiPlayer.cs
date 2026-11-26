@@ -4,7 +4,6 @@
 //  Time：2023-11-07 20:27:39
 //  GitUser: azzinoth01
 //===================================================
-using Sirenix.OdinInspector;
 using UnityEngine;
 
 public class CreateAiPlayer : MonoBehaviour
@@ -106,12 +105,10 @@ public class CreateAiPlayer : MonoBehaviour
     }
 
     [ContextMenu("Start AI spawning")]
-    [Button("Start AI spawning")]
-    private void StartAI() {
+    public void StartAI() {
         _startSpawning = true;
     }
 
-    [Button("Stop AI spawning")]
     [ContextMenu("Stop AI spawning")]
     public void StopAI() {
         _startSpawning = false;
